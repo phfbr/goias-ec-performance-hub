@@ -36,8 +36,8 @@ Organizar dados de partidas e finalizações em uma visão analítica que facili
 ## Páginas do dashboard
 
 1. **Visão geral:** indicadores consolidados de resultados e desempenho na temporada.
-2. **Análise ofensiva:** exploração dos indicadores de produção ofensiva.
-3. **Análise defensiva e partidas:** acompanhamento de desempenho defensivo e resultados por jogo.
+2. **Performance coletiva:** gols marcados e sofridos por rodada, em casa e fora.
+3. **Análise de partidas:** histórico de jogos, placar, pontos por rodada e saldo de gols.
 4. **Análise tática e finalizações:** formações utilizadas, aproveitamento, distribuição e localização das finalizações, além de xG por formação.
 5. **Análise individual de jogadores:** rankings de gols, xG, volume e precisão de finalizações, evolução do xG acumulado e destaque individual.
 
